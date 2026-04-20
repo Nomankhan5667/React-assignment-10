@@ -1,0 +1,35 @@
+.header {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+.header-subtitle {
+  font-size: 14px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+  }
+  
+  .header-title {
+    font-size: 22px;
+  }
+}
